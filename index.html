@@ -394,8 +394,7 @@ function gbLer(id){try{return JSON.parse(localStorage.getItem('gb:'+id))||[]}cat
 function foto(p,ed){
   const src=fonte(p),ch=src===p.imagem;
   const c=src?'<img src="'+esc(src)+'" alt="'+u('alt')+esc(p.nome)+'">':'<span class="vazio">'+(ed?u('addImg')+esc(p.nome):u('soon'))+'</span>';
-  const inp=ed?'<input type="file" accept="image/*" data-id="'+p.id+'" aria-label="'+u('addAria')+esc(p.nome)+'">':'';
-  return '<div class="foto'+(src?' tem':'')+(ch?' chibi':'')+'" style="--c:'+p.cor+'">'+c+inp+'</div>';
+  return '<div class="foto'+(src?' tem':'')+(ch?' chibi':'')+'" style="--c:'+p.cor+'">'+c+'</div>';
 }
 function home(){
   document.title=u('site');
